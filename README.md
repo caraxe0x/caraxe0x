@@ -4,7 +4,7 @@
 
 hey i'm [caraxe](https://github.com/caraxe0x)
 
-Developer and programmer, focused on automation
+developer and programmer, focused on automation
 
 ## me ♥️
 
