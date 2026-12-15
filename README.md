@@ -4,7 +4,7 @@
 
 hey i'm [caraxe](https://github.com/caraxe0x)
 
-developer & programmer, into systems
+Developer and programmer, focused on automation
 
 ## me ♥️
 
@@ -15,8 +15,6 @@ developer & programmer, into systems
 ## what i do
 
 work on shit (lmao), mainly random c++ and c# programs, and web pages that are (somewhat) useful
-
-game decompiler (port games to the web)
 
 reverse engineer (i :heart: ghidra)
 
