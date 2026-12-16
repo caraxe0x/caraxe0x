@@ -22,6 +22,10 @@ i use debian btw
 
 i love cs2
 
+## contact
+
+[discord](https://discord.com/users/314531725197967362)
+
 ## projects
 
 - random automations and decompilations lmao
