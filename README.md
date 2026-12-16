@@ -24,7 +24,9 @@ i love cs2
 
 ## projects
 
-- coming soon
+- random automations and decompilations lmao
+
+note: ion really post most of my projects here, just interested in computers lol
 
 ## activity
 
