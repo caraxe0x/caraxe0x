@@ -1,6 +1,6 @@
 # caraxe
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=200&section=header&text=caraxe&fontColor=ffffff&fontSize=60" alt="caraxe" />
+<img src="./banner.jpg" alt="banner" />
 
 hey i'm [caraxe](https://github.com/caraxe0x)
 
